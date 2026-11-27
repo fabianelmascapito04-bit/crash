@@ -1,0 +1,643 @@
+
+/* ========================================
+   ESTILOS GENERALES
+======================================== */
+
+body {
+    background-color: #101010;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+h1, h2, h3 {
+    color: #ff7218;
+}
+
+p {
+    color: #cccccc;
+    line-height: 1.6;
+}
+
+a {
+    color: #ffc928;
+    text-decoration: none;
+}
+
+/* ========================================
+   MENU PRINCIPAL
+======================================== */
+
+header {
+    background-color: #181818;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+header img {
+    width: 120px;
+    height: auto;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff7218;
+}
+a[href="#comprar"] {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    background-color: #ff5722;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+a[href="comprar.html"]:hover {
+    background-color: #e64a19;
+    transform: scale(1.05);
+}
+/* ========================================
+   INICIO / PORTADA
+======================================== */
+
+#inicio {
+    min-height: 400px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 35px;
+    background: linear-gradient(135deg, #101010, #54240f);
+    text-align: left;
+}
+
+#inicio h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+#inicio h2 {
+    color: #ffc928;
+}
+
+#inicio p {
+    font-size: 17px;
+}
+
+#inicio a {
+    display: inline-block;
+    background-color: #ff7218;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 8px;
+    margin: 10px 8px 0 0;
+    font-weight: bold;
+}
+
+#inicio a:hover {
+    background-color: #ffc928;
+    color: #111111;
+}
+
+#inicio img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+}
+
+/* VIDEO DE PORTADA */
+
+.video-trailer {
+    width: 100%;
+    max-width: 600px;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    border: none;
+    border-radius: 12px;
+    display: block;
+    margin: auto;
+}
+
+/* ========================================
+   HISTORIA
+======================================== */
+
+/* ===============================
+   HISTORIA
+=============================== */
+
+#historia {
+    background-color: #181818;
+    padding: 40px 20px;
+}
+
+#historia > div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 20px auto 0;
+    flex-wrap: wrap;
+}
+
+#historia img {
+    width: 100%;
+    max-width: 550px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+
+#historia > div > div {
+    flex: 1;
+    min-width: 280px;
+    text-align: left;
+}
+/* ========================================
+   PERSONAJES
+======================================== */
+
+#personajes {
+    background-color: #101010;
+}
+
+#personajes > div,
+#personajes .contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 30px auto 0;
+}
+
+/* TARJETAS */
+
+.tarjeta {
+    background-color: #222222;
+    border-radius: 12px;
+    overflow: hidden;
+    padding: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+    text-align: center;
+}
+
+/* IMAGENES DE LOS PERSONAJES */
+
+.tarjeta img,
+#personajes article img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+
+.tarjeta h3 {
+    color: #ff7218;
+    font-size: 22px;
+    margin: 15px 0 8px;
+}
+
+.tarjeta p {
+    color: #cccccc;
+    margin-bottom: 10px;
+}
+
+/* COLORES DE LAS TARJETAS */
+
+.tarjeta.crash {
+    border-top: 4px solid #ff7218;
+}
+
+.tarjeta.coco {
+    border-top: 4px solid #ffc928;
+}
+
+.tarjeta.akuaku {
+    border-top: 4px solid #e74c3c;
+}
+
+.tarjeta.cortex {
+    border-top: 4px solid #3498db;
+}
+
+.tarjeta.nina {
+    border-top: 4px solid #9b59b6;
+}
+
+/* ========================================
+   TITANES
+======================================== */
+
+#titanes {
+    background-color: #181818;
+}
+
+#titanes > div,
+#titanes .contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 30px auto 0;
+}
+
+#titanes article img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+
+#titanes article {
+    background-color: #222222;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+/* ========================================
+   JUGAR / COMBATE
+======================================== */
+
+#jugar {
+    background-color: #101010;
+}
+
+#jugar img {
+    width: 100%;
+    max-width: 800px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 20px auto;
+}
+
+/* ========================================
+   GALERIA
+======================================== */
+
+#galeria {
+    background-color: #181818;
+}
+
+#galeria > div {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+#galeria img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+}
+
+
+/* ========================================
+   PLATAFORMAS - CUADROS CON EFECTOS
+======================================== */
+
+#plataformas {
+    background: linear-gradient(135deg, #151515, #24140d);
+    padding: 70px 5%;
+    text-align: center;
+}
+
+#plataformas ul {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 35px auto;
+    max-width: 1000px;
+}
+
+#plataformas ul li {
+    background: linear-gradient(145deg, #292929, #1b1b1b);
+    color: #ffffff;
+    border: 1px solid #55301b;
+    border-bottom: 4px solid #ff7218;
+    border-radius: 12px;
+    padding: 20px 25px;
+    min-width: 170px;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+#plataformas ul li:hover {
+    background: linear-gradient(145deg, #ff7218, #d94c0b);
+    color: #ffffff;
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(255,114,24,0.3);
+    border-bottom-color: #ffc928;
+}
+
+
+
+/* ========================================
+   FORMULARIO DE COMPRA
+======================================== */
+
+#comprar {
+    background: linear-gradient(135deg, #151515, #2b160d);
+    padding: 70px 5%;
+}
+
+#comprar h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+#comprar form {
+    max-width: 650px;
+    margin: 35px auto;
+    padding: 35px;
+    background: linear-gradient(145deg, #292929, #1b1b1b);
+    border: 1px solid #55301b;
+    border-top: 4px solid #ff7218;
+    border-radius: 16px;
+    text-align: left;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5);
+}
+
+#comprar fieldset {
+    border: none;
+    padding: 0;
+    margin: 0 0 28px 0;
+}
+
+#comprar legend {
+    font-size: 18px;
+    font-weight: bold;
+    color: #ff7218;
+    padding: 0;
+    margin-bottom: 10px;
+    width: 100%;
+    border-bottom: 1px solid #3a3a3a;
+    padding-bottom: 8px;
+}
+
+#comprar label {
+    display: block;
+    margin: 18px 0 9px;
+    color: #ffc928;
+    font-weight: bold;
+}
+
+#comprar input,
+#comprar select,
+#comprar textarea {
+    width: 100%;
+    padding: 13px 15px;
+    box-sizing: border-box;
+    background-color: #111111;
+    color: #ffffff;
+    border: 1px solid #444444;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    transition: 0.3s ease;
+}
+
+#comprar input:focus,
+#comprar select:focus,
+#comprar textarea:focus {
+    outline: none;
+    border-color: #ff7218;
+    box-shadow: 0 0 10px rgba(255, 114, 24, 0.3);
+}
+
+#comprar textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#comprar input[type="radio"],
+#comprar input[type="checkbox"] {
+    width: auto;
+    accent-color: #ff7218;
+    margin-right: 8px;
+}
+
+#comprar button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    background: linear-gradient(135deg, #ff7218, #e64c0b);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 15px rgba(255, 114, 24, 0.2);
+}
+
+#comprar button:hover {
+    background: linear-gradient(135deg, #ffc928, #ff9d18);
+    color: #151515;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(255, 201, 40, 0.3);
+}
+
+
+
+/* ========================================
+   FOOTER - DISEÑO MEJORADO
+======================================== */
+
+footer {
+    background: linear-gradient(135deg, #080808, #1b1b1b);
+    border-top: 3px solid #ff7218;
+    padding: 45px 5% 25px;
+    text-align: center;
+}
+
+/* TITULO DEL FOOTER */
+
+footer h2 {
+    color: #ff7218;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+/* DESCRIPCION */
+
+footer p {
+    color: #bbbbbb;
+    font-size: 14px;
+    margin: 12px 0;
+}
+
+/* MENU DEL FOOTER */
+
+footer nav {
+    display: block;
+    width: 100%;
+    margin: 25px auto;
+}
+
+footer nav ul {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+footer nav ul li {
+    display: inline-block;
+    margin: 0;
+    padding: 0;
+}
+
+footer nav ul li a {
+    color: #ffc928;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+footer nav ul li a:hover {
+    color: #ff7218;
+    transform: translateY(-3px);
+}
+
+/* CREDITO FINAL */
+
+footer p:last-child {
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid #333333;
+    color: #888888;
+}
+
+
+/* ========================================
+   AJUSTES GENERALES
+======================================== */
+
+button,
+a {
+    transition: 0.3s ease;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* ========================================
+   CORRECCION DEL MENU HORIZONTAL
+======================================== */
+
+header {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* CONTENEDOR DEL MENU */
+
+header nav {
+    display: block !important;
+}
+
+/* LISTA DEL MENU */
+
+header nav ul {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* ELEMENTOS DE LA LISTA */
+
+header nav ul li {
+    display: inline-block !important;
+    margin: 0;
+    padding: 0;
+}
+
+/* ENLACES */
+
+header nav ul li a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+header nav ul li a:hover {
+    color: #ff7218;
+}
+
+/* BOTON COMPRAR */
+
+header > a {
+    display: inline-block;
+    background-color: #ff7218;
+    color: white;
+    border: 2px solid #ffc928;
+    padding: 12px 22px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    white-space: nowrap;
+}

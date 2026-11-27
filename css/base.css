@@ -1,0 +1,52 @@
+
+/* CONFIGURACION GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-blanco);
+    font-family: var(--fuente-principal);
+    line-height: 1.6;
+}
+
+/* IMAGENES */
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ENLACES */
+
+a {
+    color: var(--color-blanco);
+    text-decoration: none;
+}
+
+/* LISTAS */
+
+ul {
+    list-style: none;
+}
+
+/* TITULOS */
+
+h1, h2, h3 {
+    line-height: 1.2;
+}
+
+/* CONTENIDO */
+
+main {
+    width: 100%;
+    overflow: hidden;
+}

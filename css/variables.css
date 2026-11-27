@@ -1,0 +1,20 @@
+
+:root {
+    /* COLORES PRINCIPALES */
+    --color-fondo: #101010;
+    --color-secundario: #1b1b1b;
+    --color-naranja: #ff7218;
+    --color-amarillo: #ffc928;
+    --color-blanco: #ffffff;
+    --color-gris: #bdbdbd;
+
+    /* TIPOGRAFIA */
+    --fuente-principal: Arial, sans-serif;
+
+    /* TAMAÑOS */
+    --ancho-contenido: 1200px;
+
+    /* EFECTOS */
+    --sombra: 0 8px 25px rgba(0,0,0,0.4);
+    --radio: 12px;
+}
